@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, intial-scale=1.0">
+	<title> Regristrtion form</title>
+</head>
+<body>
+	<h1>Regristrtion form</h1>
+	
+	<form>
+		<!--Name-->
+		<lable for="Name">Full name</label><br>	
+		<input type="text"
+			id="name"
+			name="fullname"
+			placeholder="Enter your Name"
+			Required>
+			<br><br>
+
+		<!--email-->
+		<lable for="email">email adress</label><br>	
+		<input type="email"
+			id="email"
+			name="email"
+			placeholder="Enter your email address"
+			Required>
+			<br><br>
+
+		
+		<!--password-->
+		<lable for="password">password</label><br>	
+		<input type="password"
+			id="password"
+			name="password"
+			placeholder="Enter your password"
+			Required>
+			<br><br>
+
+
+		<!--Age-->
+		<lable for="Age">Age</label><br>	
+		<input type="number"
+			id="Age"
+			name="Age"
+			min="18"
+			max="30"
+			Required>
+			<br><br>
+
+		<!--Gender-->
+		<p>Gender</p>	
+		<input type="radio"
+			id="male"
+			name="Gender"
+			value="male"
+			checked>
+		<label for="male">Male</label>
+
+			<input type="radio"
+			id="female"
+			name="Gender"
+			value="female">
+		<label for="female">Female</label>
+			<br><br>
+
+		<!--Skills-->
+		<p>Skills</p>	
+			<input type="checkbox"
+			id="html"
+			name="Skills"
+			value="html">
+			<label for="html">Html</label>
+
+			<input type="checkbox"
+			id="css"
+			name="Skills"
+			value="css">
+			<label for="css">css</label>
+
+			<input type="checkbox"
+			id="js"
+			name="Skills"
+			value="js">
+			<label for="js">js</label>
+			<br><br>
+
+		<!--Date of birth-->
+		<label for="dob">Date of birth</label><br>
+			<input type="date"
+				id="dob"
+				name="dob">
+			<br><br>
+		
+		<!--random field-->
+		<lable for="country">Country</label><br>	
+		<input type="text"
+			id="name"
+			name="country"
+			value="india"
+			readonly>
+			<br><br>
+		
+		<!--Disable field-->
+		<lable for="user id">user id</label><br>	
+		<input type="text"
+			id="userid"
+			name="fullname"
+			value="USER12380"
+			disabled>
+			<br><br>
+
+		<button type="submit">Register</button>
+
+	</form>
+</body>
+</html>
